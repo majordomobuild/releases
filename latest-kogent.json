@@ -1,12 +1,12 @@
 {
-  "version": "1.226.1",
-  "notes": "Kogent kogent-v1.226.1",
-  "pub_date": "2027-01-02T00:29:26Z",
+  "version": "1.227.0",
+  "notes": "Kogent kogent-v1.227.0",
+  "pub_date": "2027-01-02T02:21:35Z",
   "requires": ["prompts.run", "prompt:featureSummary.draft", "prompt:featureOutcome.draft", "prompt:requirements.draftFromText", "prompt:specImpact.classify", "prompt:specImpact.areas", "prompt:bug.suggestFeature", "prompt:roadmap.planImport", "prompt:newApp.describe", "prompt:specGraph.reword", "prompt:specGraph.readScenario", "prompt:specGraph.illustrationRow", "prompt:specGraph.contradicts", "prompt:specGraph.followUpRequirements", "prompt:agent.converse", "prompt:agent.customers", "prompt:agent.caseFromReply", "prompt:mermaid.author", "prompt:mermaid.repair", "prompt:prose.rewrite", "prompt:requirementComposer.converse", "prompt:specValidator.analysis", "prompt:foundations.boxCheck", "prompt:plainLines.write", "prompts.turn", "prompt:assistant.chat", "prompt:assistant.chat.propose", "prompt:assistant.chat.spec", "prompt:persona.system", "prompt:persona.verdict", "prompt:persona.action", "prompt:persona.skill", "prompts.turn.toolText", "specGraph.accessRules", "specGraph.checkActor", "guidedFoundations", "askKogentSpecs", "storyMapsAsk", "planChangesAsk", "askPages", "problemsToWorkAsk", "askKogentActions.builds", "askKogentReviews", "shipAsk", "setupAsk", "personaPageLinks", "apiDesignAsk", "screensAsk", "picturesAsk", "agentsAsk", "agentChangesAsk", "agentSuggestAsk", "askGuides"],
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNVF0Y1FvSjlkNmw0Yzd4cXZiVGcrSHJleFZWSmhlUmk3TFJvelM3SkJCa3JxRHJRQWdnLzZ5bnU1bmN3aWwrUEhOSTE5MjFZemtWSU9SWUgweWZQQUhqTU5tYUxqSEFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODQ5NzI4CWZpbGU6a29nZW50LmFwcC50YXIuZ3oJdmVyc2lvbjoxLjIyNi4xClV4eXZSMjJyemJtVXM4OCt5aGlNM0dTWnl1L3RFSExHOUJnNTNDWkxVK1d5MzNDSWp0NDJ0ZmFWWHlqSkpTa0RuRld3SWl4ZGw4NytuaGpuSkpEYURnPT0K",
-      "url": "https://github.com/majordomobuild/releases/releases/download/kogent-v1.226.1/kogent.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNVF0Y1FvSjlkNmdocGJSR3VXNGZZZHBwMXdCa0dvTWZLbkUvRmM2enVpVHU1SXRyR2dxVkxFMTBpbnViZ0FYL1lndVJKQ1JzbUdzeXo1NHBBUzgzTkFseS9mUTVXTHdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODU2NDYxCWZpbGU6a29nZW50LmFwcC50YXIuZ3oJdmVyc2lvbjoxLjIyNy4wCmFDdU12d2NWbG5IS2RZY3QzdjhTV20vWU9ub2V5QjlnNFJGcWlURkFybnkwMjB2a2pybmRJRTJoc3Fham1Rb1ZKcUhPdmNxQ1F4a3NVakJ4SC9QUEFRPT0K",
+      "url": "https://github.com/majordomobuild/releases/releases/download/kogent-v1.227.0/kogent.app.tar.gz"
     }
   }
 }
